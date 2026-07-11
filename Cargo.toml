@@ -1,0 +1,6 @@
+[package]
+name = "rust-todo-cli-3610"
+version = "0.1.4"
+edition = "2021"
+
+[dependencies]
